@@ -1,0 +1,7 @@
+services:
+  bentopdf:
+    container_name: bentopdf
+    image: lswat/bentopdf:latest # O la imagen oficial disponible
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
